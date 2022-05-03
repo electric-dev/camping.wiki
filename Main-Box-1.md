@@ -1,6 +1,7 @@
 * Saucepan
 * Ridgemonkey
-* Plates
+* Plates (3+3)
+* Cereal bowls (3)
 * Cups (2)
 * Glasses (2)
 * Washing up liquid
@@ -10,3 +11,9 @@
 * Gas lighter
 * Binbags
 * Mallet
+* Inflatable solar lights (2)
+* Tennis ball
+* Spatula
+* First Aid Kit
+
+

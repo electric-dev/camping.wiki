@@ -7,4 +7,6 @@
 * Insect zapper
 * Battery light
 * Playing cards
-
+* Gas lighter
+* Binbags
+* Mallet

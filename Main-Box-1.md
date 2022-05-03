@@ -1,0 +1,6 @@
+Saucepan
+Ridgemonkey
+Plates
+Cups (2)
+Glasses (2)
+Washing up liquid

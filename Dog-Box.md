@@ -12,3 +12,4 @@
 * Water Bottle
 * Long lead for tether
 * Dog first aid kit
+* Dog Wipes

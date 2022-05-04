@@ -1,0 +1,14 @@
+* Wet Food
+* Kibble
+* Bowl
+* Collar
+* Harness
+* Short Lead
+* Retractable Lead
+* Chews
+* Treats
+* Toys
+* Poo Bags
+* Water Bottle
+* Long lead for tether
+* Dog first aid kit

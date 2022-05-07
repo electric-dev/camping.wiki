@@ -1,16 +1,15 @@
 * Saucepan
-* Ridgemonkey
+* Ridgemonkey (Small)
+* Ridgemonkey (Large)
 * Plates (3+3)
 * Cereal bowls (3)
 * Cups (2)
 * Glasses (2)
 * Washing up liquid
 * Insect zapper
-* Battery light
 * Playing cards
 * Gas lighter
 * Mallet
-* Inflatable solar lights (2)
 * Tennis ball
 * Spatula
 

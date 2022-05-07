@@ -9,11 +9,9 @@
 * Battery light
 * Playing cards
 * Gas lighter
-* Binbags
 * Mallet
 * Inflatable solar lights (2)
 * Tennis ball
 * Spatula
-* First Aid Kit
 
 

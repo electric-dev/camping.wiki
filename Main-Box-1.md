@@ -7,7 +7,6 @@
 * Glasses (2)
 * Washing up liquid
 * Gas lighter
-* Mallet
 * Tennis ball
 * Spatula
 

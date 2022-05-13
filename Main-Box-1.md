@@ -6,7 +6,6 @@
 * Cups (2)
 * Glasses (2)
 * Washing up liquid
-* Insect zapper
 * Playing cards
 * Gas lighter
 * Mallet

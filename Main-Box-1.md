@@ -6,7 +6,6 @@
 * Cups (2)
 * Glasses (2)
 * Washing up liquid
-* Gas lighter
 * Tennis ball
 * Spatula
 

@@ -8,3 +8,4 @@
 * 2mm allen key
 * Pen
 * Pencil
+* Gas lighter

@@ -8,5 +8,6 @@
 * Washing up liquid
 * Tennis ball
 * Spatula
+* Pliers
 
 

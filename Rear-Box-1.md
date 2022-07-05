@@ -1,3 +1,3 @@
-Mains extension lead
-Fly zapper
-Plastic hooks (4)
+* Mains extension lead
+* Fly zapper
+* Plastic hooks (4)

@@ -3,7 +3,7 @@
 * Tin opener
 * Bottle opener
 * Spirit level
-* Spring clips (4)
+* Spring clips (2)
 * Philips screwdriver
 * 2mm allen key
 * Pen

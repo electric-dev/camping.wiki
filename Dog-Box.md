@@ -14,3 +14,4 @@
 * Long lead for tether
 * Dog first aid kit
 * Dog Wipes
+* Small Thermos Flask

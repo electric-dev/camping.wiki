@@ -15,3 +15,4 @@
 * Dog Wipes
 * Dog Towel
 * Small Thermos Flask
+* Dog Brush

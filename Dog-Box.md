@@ -16,3 +16,4 @@
 * Dog Towel
 * Small Thermos Flask
 * Dog Brush
+* Dog First Aid Kit

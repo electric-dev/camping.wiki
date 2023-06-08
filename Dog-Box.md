@@ -1,6 +1,7 @@
 * Wet Food
 * Kibble
-* Bowl
+* Food Bowl
+* Water Bowl
 * Collar
 * Harness
 * Short Lead
@@ -14,6 +15,5 @@
 * Long lead for tether
 * Dog Wipes
 * Dog Towel
-* Small Thermos Flask
 * Dog Brush
 * Dog First Aid Kit

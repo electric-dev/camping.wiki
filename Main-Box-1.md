@@ -6,8 +6,9 @@
 * Cups (2)
 * Wine glasses (2)
 * Pint Glasses (2)
-* Washing up liquid
 * Spatula
+* Wooden Spoon
+* Matches
 * Pliers
 
 

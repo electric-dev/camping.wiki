@@ -9,6 +9,7 @@
 * Windbreak
 * Picnic blanket
 * Dog shelter
+* Washing up bowl
 
 
 

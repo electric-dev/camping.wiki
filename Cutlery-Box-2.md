@@ -9,3 +9,4 @@
 * Pen
 * Pencil
 * Gas lighter
+* Awning rail clips
